@@ -1,0 +1,127 @@
+/* ---------- GLOBAL ---------- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", Arial, sans-serif;
+
+    /* Modern Smooth Gradient */
+    background: linear-gradient(135deg, #6d28d9, #2563eb);
+    background-size: 300% 300%;
+    animation: movingGradient 10s ease infinite;
+
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ---------- FORM CONTAINER ---------- */
+.container {
+    width: 380px;
+    padding: 40px 35px;
+
+    /* Glassmorphism */
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border-radius: 22px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* ---------- TITLE ---------- */
+h2 {
+    text-align: center;
+    color: #ffffff;
+    font-size: 30px;
+    margin-bottom: 28px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+/* ---------- LABEL ---------- */
+label {
+    color: #f2f2f2;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* ---------- INPUT ---------- */
+input, select {
+    width: 100%;
+    padding: 14px;
+    margin-top: 6px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+
+    background: rgba(255, 255, 255, 0.28);
+    border: none;
+    outline: none;
+
+    color: #ffffff;
+    font-size: 15px;
+
+    box-shadow: inset 2px 2px 6px rgba(0,0,0,0.2);
+    transition: 0.3s ease;
+}
+
+input::placeholder {
+    color: #e9e9e9;
+}
+
+input:focus {
+    background: rgba(255, 255, 255, 0.40);
+    transform: scale(1.03);
+}
+
+/* ---------- BUTTON ---------- */
+button {
+    width: 100%;
+    padding: 15px;
+    font-size: 17px;
+    font-weight: 700;
+
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+
+    background: linear-gradient(135deg, #00d2ff, #3a7bd5);
+    color: white;
+
+    box-shadow: 0 5px 18px rgba(0,0,0,0.25);
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #0094c6, #255fac);
+    transform: translateY(-3px);
+}
+
+/* ---------- ANIMATIONS ---------- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes movingGradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ---------- LINKS (Login Here / Register Here) ---------- */
+a {
+    color:  #facc15;;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+a:hover {
+    color: #fde047;
+    text-decoration: underline;
+}
+
